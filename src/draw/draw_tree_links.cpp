@@ -1,3 +1,21 @@
+/* ======================================================================================
+ * Library       : vhpack81treesvg
+ * Description   : Specialized C++17 research tool for building,
+ *                 transforming, and visualizing Huffman coding trees
+ *                 and TCode structures directly to SVG.
+ * Revision      : 0.1.0
+ * Source        : https://github.com/vigatron/vhpack81treesvg
+ * Disclaimer    : Provided "AS IS", without warranty.
+ * License       : MIT
+ * File          : src/draw/draw_tree_links.cpp
+ * Content size  : 1829
+ * Date / Time   : 18-12-2026 09:04:41
+ * MD5           : 518489ee1875641378fdb515733136c0
+ * Notes         : MD5 = file content without header/footer
+ * Encoding      : UTF-8
+ * Author        : Viktor Glebov / V01G04A81
+ * Copyright     : © 2026 Viktor Glebov
+ * ========================[ BEGIN FILE CONTENT ]====================================== */
 #include "draw.hpp"
 
 extern TreeGenParamsIn		iparams;
@@ -53,3 +71,12 @@ void draw_links( VHTree & tree , VHTreeGfx & tgfx , int idx) {
 		draw_link( tgfx , idx, tree.getrigh(idx));
 		draw_links( tree , tgfx , tree.getleft(idx));
 		draw_links( tree , tgfx , tree.getrigh(idx)); } }
+/* ========================[  END FILE CONTENT  ]========================
+ * Library          : vhpack81treesvg
+ * File             : src/draw/draw_tree_links.cpp
+ * Revision         : 0.1.0
+ * Content size     : 1829
+ * Date / Time      : 18-12-2026 09:04:41
+ * MD5              : 518489ee1875641378fdb515733136c0
+ * Copyright        : © 2026 Viktor Glebov
+ * ====================================================================== */

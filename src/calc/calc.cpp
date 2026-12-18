@@ -1,3 +1,21 @@
+/* ======================================================================================
+ * Library       : vhpack81treesvg
+ * Description   : Specialized C++17 research tool for building,
+ *                 transforming, and visualizing Huffman coding trees
+ *                 and TCode structures directly to SVG.
+ * Revision      : 0.1.0
+ * Source        : https://github.com/vigatron/vhpack81treesvg
+ * Disclaimer    : Provided "AS IS", without warranty.
+ * License       : MIT
+ * File          : src/calc/calc.cpp
+ * Content size  : 7048
+ * Date / Time   : 18-12-2026 09:04:41
+ * MD5           : 8b73cece422a29f54c41accddb49e158
+ * Notes         : MD5 = file content without header/footer
+ * Encoding      : UTF-8
+ * Author        : Viktor Glebov / V01G04A81
+ * Copyright     : © 2026 Viktor Glebov
+ * ========================[ BEGIN FILE CONTENT ]====================================== */
 #include "global.hpp"
 #include "calc.hpp"
 
@@ -226,3 +244,12 @@ void VHCalcHelper::CalcTreeGfx(
 
 // int svgcalc_ramka_width     () { return gfx_ramka.w; }
 // int svgcalc_ramka_height    () { return gfx_ramka.h; }
+/* ========================[  END FILE CONTENT  ]========================
+ * Library          : vhpack81treesvg
+ * File             : src/calc/calc.cpp
+ * Revision         : 0.1.0
+ * Content size     : 7048
+ * Date / Time      : 18-12-2026 09:04:41
+ * MD5              : 8b73cece422a29f54c41accddb49e158
+ * Copyright        : © 2026 Viktor Glebov
+ * ====================================================================== */

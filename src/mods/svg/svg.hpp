@@ -1,3 +1,21 @@
+/* ======================================================================================
+ * Library       : vhpack81treesvg
+ * Description   : Specialized C++17 research tool for building,
+ *                 transforming, and visualizing Huffman coding trees
+ *                 and TCode structures directly to SVG.
+ * Revision      : 0.1.0
+ * Source        : https://github.com/vigatron/vhpack81treesvg
+ * Disclaimer    : Provided "AS IS", without warranty.
+ * License       : MIT
+ * File          : src/mods/svg/svg.hpp
+ * Content size  : 7469
+ * Date / Time   : 18-12-2026 09:04:41
+ * MD5           : 9c5d839204316af35bf793b3061fc475
+ * Notes         : MD5 = file content without header/footer
+ * Encoding      : UTF-8
+ * Author        : Viktor Glebov / V01G04A81
+ * Copyright     : © 2026 Viktor Glebov
+ * ========================[ BEGIN FILE CONTENT ]====================================== */
 #pragma once
 
 #include <string>
@@ -169,3 +187,12 @@ class VHSVG {
 };
 
 extern VHSVG svg;
+/* ========================[  END FILE CONTENT  ]========================
+ * Library          : vhpack81treesvg
+ * File             : src/mods/svg/svg.hpp
+ * Revision         : 0.1.0
+ * Content size     : 7469
+ * Date / Time      : 18-12-2026 09:04:41
+ * MD5              : 9c5d839204316af35bf793b3061fc475
+ * Copyright        : © 2026 Viktor Glebov
+ * ====================================================================== */
