@@ -1,10 +1,17 @@
 # vhpack81treesvg
 
+![Language](https://img.shields.io/badge/C%2B%2B-17-blue.svg)
+![Platform](https://img.shields.io/badge/platform-Desktop-lightgrey.svg)
+![License](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Version](https://img.shields.io/badge/version-0.1.0-orange.svg)
+![Author](https://img.shields.io/badge/Author-Viktor%20Glebov-red.svg)
+
+
 ### Huffman Tree / TCode / Spectrum → SVG visualizer
 
 `vhpack81treesvg` is a small C++17 experimental tool for building, transforming and visualizing binary coding trees.
 
-Revision: 0.0.3
+Revision: 0.1.0
 
 The project was created as a development and analysis utility around the `VHPack81` / `VHPack` data representation and related tree structures.
 
@@ -1410,5 +1417,7 @@ hardware  ->  representation  ->  algorithm
 ```
 
 `vhpack81treesvg` is a small tool for making the invisible parts of a coding algorithm visible.
+
+License: MIT
 
 (C) 2025-2026 Viktor Glebov / V01G04A81

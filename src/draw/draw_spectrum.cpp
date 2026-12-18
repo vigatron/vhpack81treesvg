@@ -1,3 +1,21 @@
+/* ======================================================================================
+ * Library       : vhpack81treesvg
+ * Description   : Specialized C++17 research tool for building,
+ *                 transforming, and visualizing Huffman coding trees
+ *                 and TCode structures directly to SVG.
+ * Revision      : 0.1.0
+ * Source        : https://github.com/vigatron/vhpack81treesvg
+ * Disclaimer    : Provided "AS IS", without warranty.
+ * License       : MIT
+ * File          : src/draw/draw_spectrum.cpp
+ * Content size  : 3846
+ * Date / Time   : 18-12-2026 09:04:41
+ * MD5           : 940c4a054915779f3e41647c17d377bb
+ * Notes         : MD5 = file content without header/footer
+ * Encoding      : UTF-8
+ * Author        : Viktor Glebov / V01G04A81
+ * Copyright     : © 2026 Viktor Glebov
+ * ========================[ BEGIN FILE CONTENT ]====================================== */
 #include "draw.hpp"
 
 #include <algorithm>
@@ -132,3 +150,12 @@ void draw_spectrum() {
 	//     int hh  = arr3[i];
 	//     int sy  = gfxrect_spectrum.ey - hh - 128;
 	//     svg.rect( x, sy, 2, hh, 1, "gray" ); }
+/* ========================[  END FILE CONTENT  ]========================
+ * Library          : vhpack81treesvg
+ * File             : src/draw/draw_spectrum.cpp
+ * Revision         : 0.1.0
+ * Content size     : 3846
+ * Date / Time      : 18-12-2026 09:04:41
+ * MD5              : 940c4a054915779f3e41647c17d377bb
+ * Copyright        : © 2026 Viktor Glebov
+ * ====================================================================== */

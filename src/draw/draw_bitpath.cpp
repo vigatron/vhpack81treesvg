@@ -1,3 +1,21 @@
+/* ======================================================================================
+ * Library       : vhpack81treesvg
+ * Description   : Specialized C++17 research tool for building,
+ *                 transforming, and visualizing Huffman coding trees
+ *                 and TCode structures directly to SVG.
+ * Revision      : 0.1.0
+ * Source        : https://github.com/vigatron/vhpack81treesvg
+ * Disclaimer    : Provided "AS IS", without warranty.
+ * License       : MIT
+ * File          : src/draw/draw_bitpath.cpp
+ * Content size  : 2231
+ * Date / Time   : 18-12-2026 09:04:41
+ * MD5           : bc33c0395ecf96ed1fa41ebdf8b91173
+ * Notes         : MD5 = file content without header/footer
+ * Encoding      : UTF-8
+ * Author        : Viktor Glebov / V01G04A81
+ * Copyright     : © 2026 Viktor Glebov
+ * ========================[ BEGIN FILE CONTENT ]====================================== */
 #include "draw.hpp"
 
 using namespace std;
@@ -57,3 +75,12 @@ void draw_bitpath_back( const VHRect & rect ) {
 	for(int i=0; i<SYMSINCON; i++) {
 		std::string bcol = (i%2)? "#F8F8F8" : "#F4F4F4";
 		draw_bitpath_backline(rect , i, bcol); } }
+/* ========================[  END FILE CONTENT  ]========================
+ * Library          : vhpack81treesvg
+ * File             : src/draw/draw_bitpath.cpp
+ * Revision         : 0.1.0
+ * Content size     : 2231
+ * Date / Time      : 18-12-2026 09:04:41
+ * MD5              : bc33c0395ecf96ed1fa41ebdf8b91173
+ * Copyright        : © 2026 Viktor Glebov
+ * ====================================================================== */

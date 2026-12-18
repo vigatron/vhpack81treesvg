@@ -1,3 +1,21 @@
+/* ======================================================================================
+ * Library       : vhpack81treesvg
+ * Description   : Specialized C++17 research tool for building,
+ *                 transforming, and visualizing Huffman coding trees
+ *                 and TCode structures directly to SVG.
+ * Revision      : 0.1.0
+ * Source        : https://github.com/vigatron/vhpack81treesvg
+ * Disclaimer    : Provided "AS IS", without warranty.
+ * License       : MIT
+ * File          : src/mods/colors/colors.cpp
+ * Content size  : 1891
+ * Date / Time   : 18-12-2026 09:04:41
+ * MD5           : 6659a83c2438c07af5c83bcdaf838b99
+ * Notes         : MD5 = file content without header/footer
+ * Encoding      : UTF-8
+ * Author        : Viktor Glebov / V01G04A81
+ * Copyright     : © 2026 Viktor Glebov
+ * ========================[ BEGIN FILE CONTENT ]====================================== */
 #include "colors.hpp"
 
 std::string colors::white       = "#FFFFFF";
@@ -75,3 +93,12 @@ const sColor * elm_color( bool issym, bool isroot, bool iscontr ) {
 	if( iscontr )	return & arrcolors[3];
 	if( issym	)	return & arrcolors[0];
 	return & arrcolors[1]; }
+/* ========================[  END FILE CONTENT  ]========================
+ * Library          : vhpack81treesvg
+ * File             : src/mods/colors/colors.cpp
+ * Revision         : 0.1.0
+ * Content size     : 1891
+ * Date / Time      : 18-12-2026 09:04:41
+ * MD5              : 6659a83c2438c07af5c83bcdaf838b99
+ * Copyright        : © 2026 Viktor Glebov
+ * ====================================================================== */
